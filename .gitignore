@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Scraped data — never commit PitchBook inputs or generated outputs (contains PII)
+inputs/*
+outputs/*
+!inputs/.gitkeep
+!outputs/.gitkeep
